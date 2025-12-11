@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión Funciones - Juego Interactivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="main-screen">
+        <h1>MISIÓN: Funciones Matemáticas</h1>
+        <button id="start-btn" class="btn">Iniciar Misión</button>
+    </div>
+
+    <div id="module-1" class="module">
+        <h2>Módulo 1: Funciones Lineales</h2>
+        <canvas id="linear-canvas" width="500" height="400"></canvas>
+        <button id="next-1" class="btn">Ir al siguiente módulo</button>
+    </div>
+
+    <div id="module-2" class="module">
+        <h2>Módulo 2: Funciones Cuadráticas</h2>
+        <canvas id="quadratic-canvas" width="500" height="400"></canvas>
+        <button id="finish-btn" class="btn">Finalizar Misión</button>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <p id="modal-text"></p>
+            <button id="modal-close" class="btn">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

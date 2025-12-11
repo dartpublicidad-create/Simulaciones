@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0a0c1b;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#main-screen {
+    padding-top: 100px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background: #3aa0ff;
+}
+
+.module {
+    display: none;
+    padding-top: 40px;
+}
+
+.module.active {
+    display: block;
+}
+
+canvas {
+    border: 2px solid #fff;
+    margin-top: 20px;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: #222;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+}
